@@ -23,7 +23,8 @@ PearTree requires Solr 5.2+ due to its utilization of the Solr REST API. Solr mu
 
 1. Add it to app/metadata/metadata.yml
 2. Add it to one of the XSDs in /public
-3. Reindex
+3. Optionally add it to `MetadataProfile::default_element_defs`
+4. Reindex
 
 # Removing Elements
 
