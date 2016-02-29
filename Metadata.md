@@ -24,14 +24,16 @@ Currently, PearTree uses dynamicFields and copyFields exclusively. The document 
 5. Add code to `Deserialization::from_lrp_xml` to deserialize the entity from XML
 6. Add code to `Entity.from_solr` to deserialize the entity from Solr
 7. Add code to `Entity.to_solr` (or subclass overrides) to serialize the entity to Solr
-8. Reindex
+8. Update fixtures
+9. Reindex
 
 # Adding Descriptive Elements
 
 1. Add it to app/metadata/metadata.yml
 2. Add it to one of the XSDs in /public
 3. Optionally add it to `MetadataProfile::default_element_defs`
-4. Reindex
+4. Update fixtures
+5. Reindex
 
 # Removing Elements
 
