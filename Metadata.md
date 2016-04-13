@@ -17,7 +17,7 @@ Currently, PearTree uses dynamicFields and copyFields exclusively. The document 
 
 # Adding Technical Elements
 
-1. Add it to `Solr::Fields`
+1. Add it to `Item::SolrFields`
 2. Add it to app/metadata/metadata.yml
 3. Add it to one of the XSDs in /public
 4. Add a corresponding accessor on `Entity` or one of its subclasses
