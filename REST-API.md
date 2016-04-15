@@ -32,7 +32,7 @@ For endpoints that require authentication/authorization, you must be on a campus
 
 ### Create/Update
 
-`POST /items`
+`POST /items?version=schema_version`
 * Auth required?: Yes
 * Request content types: `application/xml` ([LRP XML](https://github.com/medusa-project/PearTree/blob/develop/public/schema/1/object.xsd))
 * Response content types: `text/plain`
