@@ -1,38 +1,49 @@
-For endpoints that require authentication/authorization, you must be on a campus IP address, and you will need to use HTTP Basic authentication--contact @adolski for more information.
+For endpoints that require authentication/authorization, you must be on a campus IP address, and you will need to authenticate using HTTP Basic--contact @adolski for more information.
 
-# Entities
+# Collections
 
-## Collections
-
-### List
+## List
 
 `GET /collections`
+
 * Auth required?: No
 * Response content types: `text/html`, `application/json`
 
-### Show
+## Show
 
 `GET /collections/:id`
+
 * Auth required?: No
 * Response content types: `text/html`, `application/json`
 
-## Items
+# Items
 
-### List
+## List
 
 `GET /items`
+
 * Auth required?: No
 * Response content types: `text/html`, `application/json`
 
-### Show
+## View
 
 `GET /items/:id`
+
 * Auth required?: No
 * Response content types: `text/html`, `application/json`
 
-### Create/Update
+## Create/Update
 
-`POST /items?version=schema_version`
+`POST /items`
+
+Posted items will be either created or updated according to their `repositoryId`.
+
 * Auth required?: Yes
-* Request content types: `application/xml` ([LRP XML](https://github.com/medusa-project/PearTree/blob/develop/public/schema/1/object.xsd))
+* Request content types: `application/xml` ([DLS XML](https://github.com/medusa-project/PearTree/blob/develop/public/schema) conforming to one of the available schema versions)
 * Response content types: `text/plain`
+
+### Query Parameters
+
+| Name    | Description    | Type    | Required? | Allowed Values |
+| ------- | -------------- | ------- | --------- | -------------- |
+| version | Schema version | Integer | Yes       | 1, 2           |
