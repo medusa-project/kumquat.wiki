@@ -9,7 +9,7 @@ For endpoints that require authentication/authorization, you must be on a campus
 * Auth required?: No
 * Response content types: `text/html`, `application/json`
 
-## Show
+## View
 
 `GET /collections/:id`
 
@@ -30,7 +30,10 @@ For endpoints that require authentication/authorization, you must be on a campus
 `GET /items/:id`
 
 * Auth required?: No
-* Response content types: `text/html`, `application/json`
+* Response content types:
+    * `text/html`
+    * `application/json`
+    * `application/xml` (DLS XML; auth required; pass a `version` query variable to get a representation that conforms to a particular schema version)
 
 ## Create/Update
 
