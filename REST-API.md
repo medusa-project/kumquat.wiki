@@ -50,3 +50,11 @@ Posted items will be either created or updated according to their `repositoryId`
 | Name    | Description    | Type    | Required? | Allowed Values |
 | ------- | -------------- | ------- | --------- | -------------- |
 | version | Schema version | Integer | Yes       | 1, 2           |
+
+## Delete
+
+`DELETE /items/:id`
+
+* Auth required?: Yes
+* Request content types: any
+* Response content types: `text/plain`
